@@ -16,6 +16,7 @@
   - **Team 2:** Judit
   - **Team 3:** Dani
   - **Team 4:** Tamás E
+- **Kommunikációs csatorna:** http://eger20192leva.slack.com
 
 ## Betartandó fejlesztési folyamat:
 1. **Issue létrehozása** - Hozz létre egy issue-t. Az issue-ban leírt feladat legyen elég részletesen leírva, hogy bárki elvégezhesse. A leírt feladat mérete maximum 1-2 órás legyen, de lehetőleg kisebb.
