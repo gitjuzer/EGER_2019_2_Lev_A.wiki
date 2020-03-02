@@ -17,8 +17,6 @@
   - **Team 3:** Dani
   - **Team 4:** Tamás E
 
-
-
 ## Betartandó fejlesztési folyamat:
 1. **Issue létrehozása** - Hozz létre egy issue-t. Az issue-ban leírt feladat legyen elég részletesen leírva, hogy bárki elvégezhesse. A leírt feladat mérete maximum 1-2 órás legyen, de lehetőleg kisebb.
 2. **Létező issue kiválasztása** - Válassz ki egy issue-t és végezd el. 
@@ -30,3 +28,6 @@
     - *Done* - Kártya átmozgatása Done oszlopba.
 >Megjegyzés: Ne zárd le az issue-t, azt a code review után megtesszük.
 
+
+## Ajánlott irodalom
+Kusper Gábor: Programozási technológiák, Eger, 2015
