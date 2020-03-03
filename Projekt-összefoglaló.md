@@ -29,14 +29,26 @@
     - *Done* - Kártya átmozgatása Done oszlopba.
 >Megjegyzés: Ne zárd le az issue-t, azt a code review után megtesszük.
 
-## Előző évi példa magyarázatokkal
-**Elérhetőség:** https://github.com/pti-afp-g1/tanuloszoba
+## Előző évi példák magyarázatokkal
+- **Elérhetőség:** 
+  - https://github.com/pti-afp-g1/tanuloszoba
+  - https://github.com/gitjuzer/AFP-LEV-A
+- **Projekt** - Egy több emberes projekt fejlesztésénél nem elég az, ha az egyes emberek pár szavas megbeszélés után neki kezenek fejleszteni. Ilyenkor szinte biztos a kudarc. Egy példa a projekt levezénylésének tervére: https://github.com/gitjuzer/AFP-LEV-A/blob/master/ProjectHelp/projekt_manko.md
 - **Követelmény specifikáció:** - A vevő által meghatározott elvárások: Példa: https://github.com/pti-afp-g1/tanuloszoba/blob/develop/Docs/Kovspec.md
 - **Ajánlat:** - Elnagyolt terv alapján készített árajánlat. Példa: https://github.com/pti-afp-g1/tanuloszoba/blob/develop/Docs/AJ%C3%81NLAT.pdf
 - **Szerződés:** - Egy megrendelőnek készítendő fejlesztés nem kezdhető el szerződés nélkül. Példa: https://github.com/pti-afp-g1/tanuloszoba/blob/develop/Docs/Szerzodes.pdf
 - **Munkabecslés** - Az ajánlat elfogadásával részletes terv kell. Ezek lebontásával lehet meghatározni az egyes feladatokat. Ezek adják az alapját az issue-knak. Példa: https://github.com/pti-afp-g1/tanuloszoba/blob/develop/Docs/Munkabecsles.md
 - Mindenképpen szükség van egy átfogó tervre. Ez lehet elnagyolt, de látszódnia kell belőle, hogy milyen fejlesztésekre van szükség a cél eléréséhez. Példa: https://github.com/pti-afp-g1/tanuloszoba/blob/develop/Plan/Plan.md
-- Valahogy fel kell osztani a feladatokat. A funkcionális terv elkészítése után látni lehet, hogy milyen feladatok kell elkészüljenek. Példa: https://github.com/pti-afp-g1/tanuloszoba/blob/develop/Plan/Plan.md
+- Valahogy fel kell osztani a feladatokat. A funkcionális terv elkészítése után látni lehet, hogy milyen feladatok kell elkészüljenek. Példa: https://github.com/pti-afp-g1/tanuloszoba
+- **Adatbázis terv:** - Ha a projekt több rétegű, akkor az egyes rétegek interfészeit is előre meg kell tervezni. Ez a 2018-as projektben elég fontos volt, mivel ott az egyes csapatok az egyes rétegeket tervezték meg. A valóságban ez az élethűbb, mert mindenki specializálódik valamire. Egy példa az adatbázis tervre: https://trello-attachments.s3.amazonaws.com/5e5e45afe52c7027b1624255/5e5e45afe52c7027b16242c2/x/1a7b48abd5748fb4a299c65a82014f1b/DB_minta.jpg
+
+Célszerű átnézni a https://github.com/gitjuzer/AFP-LEV-A projektet. A develop branch tartalmazza a fejlesztéseket, amik a master ágba már nem kerültek vissza. Jól látszik, hogy a projekt gazda csak az első részben, a fejlesztések beindításánál vállalt szerepet. Onnantól kezdve a csoportok viszonylag elszigetelten dolgoztak, így a master-be már nem került minden visszavezetésre.
+
+## Trello
+2018-ban még a Trello-t használtuk a feladatok nyilvántartására. Akkor még nem készült el a GitHub-nak a fejlettebb feladatkezelője.
+Ezeket a Trello táblákat lemásoltam és publikussá tettem, hogy meg tudd tekinteni példaként: https://trello.com/b/qCcMyVT1/afp-20182-a-group .Egy másik példa: https://trello.com/b/Zu1EZLrW/afp-20181-lev-a
+
+**Ami nagyon fontos!** A 
 
 ## Ajánlott irodalom
 Kusper Gábor: Programozási technológiák, Eger, 2015
