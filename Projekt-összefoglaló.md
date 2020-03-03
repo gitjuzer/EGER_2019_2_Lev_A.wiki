@@ -48,7 +48,7 @@ Célszerű átnézni a https://github.com/gitjuzer/AFP-LEV-A projektet. A develo
 2018-ban még a Trello-t használtuk a feladatok nyilvántartására. Akkor még nem készült el a GitHub-nak a fejlettebb feladatkezelője.
 Ezeket a Trello táblákat lemásoltam és publikussá tettem, hogy meg tudd tekinteni példaként: https://trello.com/b/qCcMyVT1/afp-20182-a-group .Egy másik példa: https://trello.com/b/Zu1EZLrW/afp-20181-lev-a
 
-**Ami nagyon fontos!** A 
+>**Ami nagyon fontos!** Jelenleg a GitHub issue kezelőjének nincs dedikált mezője, mint például a JIRA esetén, ahol megadjuk, hogy adott issue-val mennyit foglalkoztunk. Ez viszont elengedhetetlen a végső elszámolásnál. Mindenképpen jelölni kell, hogy mennyi idő volt az egyes feladatok elkészítése.
 
 ## Ajánlott irodalom
 Kusper Gábor: Programozási technológiák, Eger, 2015
