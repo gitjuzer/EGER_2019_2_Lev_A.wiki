@@ -29,6 +29,14 @@
     - *Done* - Kártya átmozgatása Done oszlopba.
 >Megjegyzés: Ne zárd le az issue-t, azt a code review után megtesszük.
 
+## Előző évi példa magyarázatokkal
+**Elérhetőség:** https://github.com/pti-afp-g1/tanuloszoba
+- **Követelmény specifikáció:** - A vevő által meghatározott elvárások: Példa: https://github.com/pti-afp-g1/tanuloszoba/blob/develop/Docs/Kovspec.md
+- **Ajánlat:** - Elnagyolt terv alapján készített árajánlat. Példa: https://github.com/pti-afp-g1/tanuloszoba/blob/develop/Docs/AJ%C3%81NLAT.pdf
+- **Szerződés:** - Egy megrendelőnek készítendő fejlesztés nem kezdhető el szerződés nélkül. Példa: https://github.com/pti-afp-g1/tanuloszoba/blob/develop/Docs/Szerzodes.pdf
+- **Munkabecslés** - Az ajánlat elfogadásával részletes terv kell. Ezek lebontásával lehet meghatározni az egyes feladatokat. Ezek adják az alapját az issue-knak. Példa: https://github.com/pti-afp-g1/tanuloszoba/blob/develop/Docs/Munkabecsles.md
+- Mindenképpen szükség van egy átfogó tervre. Ez lehet elnagyolt, de látszódnia kell belőle, hogy milyen fejlesztésekre van szükség a cél eléréséhez. Példa: https://github.com/pti-afp-g1/tanuloszoba/blob/develop/Plan/Plan.md
+- Valahogy fel kell osztani a feladatokat. A funkcionális terv elkészítése után látni lehet, hogy milyen feladatok kell elkészüljenek. Példa: https://github.com/pti-afp-g1/tanuloszoba/blob/develop/Plan/Plan.md
 
 ## Ajánlott irodalom
 Kusper Gábor: Programozási technológiák, Eger, 2015
