@@ -2,8 +2,8 @@
 
 - **Projekt:** [EGER_2019_2_Lev_A](https://github.com/gitjuzer/EGER_2019_2_Lev_A)
 - **A projekt célja:** Csapat munka gyakorlása egy kitalált projekt keretén belül.
-- **A projektben részt vevő hallgatók:** [Judit](https://github.com/toserjude), [Dani](https://github.com/lengyeldani), [vakihun](https://github.com/vakihun), [S.Tomi](https://github.com/somogyitomi), [Zsolt](https://github.com/TZSOLT79), 
-- **A projekt tanácsadói:** [Klaudia](),[Tibi](https://github.com/tcsk),[Albert](https://github.com/malbertHE)
+- **A projektben részt vevő hallgatók:** [Judit](https://github.com/toserjude), [Dani](https://github.com/lengyeldani), [vakihun](https://github.com/vakihun), [S.Tomi](https://github.com/somogyitomi), [Zsolt](https://github.com/TZSOLT79), Norbi, Tamás E, Tamás Ve, Milán K, Zsolt A
+- **A projekt tanácsadói:** Klaudia,[Tibi](https://github.com/tcsk),[Albert](https://github.com/malbertHE)
 - **A projekt értékelője:** [T.Tibor](https://github.com/gitjuzer)
 - **Projekt felelős:** Dani
 - **Munkacsoportok:**
@@ -17,6 +17,11 @@
   - **Team 3:** Dani
   - **Team 4:** Tamás E
 - **Kommunikációs csatorna:** http://eger20192leva.slack.com
+
+## Csapat munka
+- **Vezető** - Felelős a projektért, a csoportok munkáinak összehangolásáért. A csoport vezetőkkel tervezze meg az egyes rétegek közötti interfészeket, ami alapján a csoportok dolgozni tudnak és a csoportok munkája végül egy rendszerré áll össze. A vezető csak a csoport vezetőkkel kommunikál, ill. utasíthatja őket feladatok végrehajtására.
+- **Csoport vezetők** - Az ő felelősségük, hogy a csoportjuk sikeresen végrehajtsa a fejlesztéseket. Mérje fel, hogy a csoportban ki mire képes és úgy ossza ki a feladatokat, hogy a csoport határidőre tudjon teljesíteni. Bármilyen probléma felmerül, ami a projektet befolyásolja, azonnal kommunikáljon a projekt vezetővel. Nem szerencsés, ha a csoport vezető egyben projekt vezető is. Ha az alá beosztott fejlesztők problémába ütköznek, akkor a csoport vezetőnek el kell hárítania a problémát, hogy a csoport teljesíteni tudjon.
+- **Fejlesztők** - Mindenki része ennek a csoportnak, a vezetők is. Végre kell hajtsák a csoport vezető által kiosztott feladatokat. Ha elakad, akkor azonnal értesítse a csoport vezetőt, amennyiben ezt nem teszi meg, akkor a csoport munkáját nehezíti vagy lehetetleníti el.
 
 ## Betartandó fejlesztési folyamat:
 1. **Issue létrehozása** - Hozz létre egy issue-t. Az issue-ban leírt feladat legyen elég részletesen leírva, hogy bárki elvégezhesse. A leírt feladat mérete maximum 1-2 órás legyen, de lehetőleg kisebb.
